@@ -1,0 +1,484 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Common_Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="Common_Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Common_DefaultPreset" xml:space="preserve">
+    <value>默认预设</value>
+  </data>
+  <data name="Common_OutsideGames" xml:space="preserve">
+    <value>游戏之外</value>
+  </data>
+  <data name="Common_Running" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="Common_NoController" xml:space="preserve">
+    <value>未连接手柄</value>
+  </data>
+  <data name="Common_StartWithWindows" xml:space="preserve">
+    <value>开机自启</value>
+  </data>
+  <data name="Common_SpaceStationRunning" xml:space="preserve">
+    <value>空间站正在运行</value>
+  </data>
+  <data name="Common_Checked" xml:space="preserve">
+    <value>已勾选</value>
+  </data>
+  <data name="Common_Unchecked" xml:space="preserve">
+    <value>未勾选</value>
+  </data>
+  <data name="Common_Selected" xml:space="preserve">
+    <value>已选择</value>
+  </data>
+  <data name="Status_Handed" xml:space="preserve">
+    <value>已交给 Steam Input</value>
+  </data>
+  <data name="Status_NotHanded" xml:space="preserve">
+    <value>未交给 Steam Input</value>
+  </data>
+  <data name="Status_Bridge" xml:space="preserve">
+    <value>扳机由 ApexSenseBridge 驱动</value>
+  </data>
+  <data name="Status_XInputHold" xml:space="preserve">
+    <value>游戏使用 XInput 模式</value>
+  </data>
+  <data name="Status_FirmwareCantHandOver" xml:space="preserve">
+    <value>固件不支持交接</value>
+  </data>
+  <data name="Status_Cable" xml:space="preserve">
+    <value>有线</value>
+  </data>
+  <data name="Status_Dongle" xml:space="preserve">
+    <value>2.4G 接收器</value>
+  </data>
+  <data name="Status_ConnectionUnknown" xml:space="preserve">
+    <value>连接方式未知</value>
+  </data>
+  <data name="Status_Charged" xml:space="preserve">
+    <value>已充满</value>
+  </data>
+  <data name="Status_Charging" xml:space="preserve">
+    <value>充电中</value>
+  </data>
+  <data name="Status_Battery" xml:space="preserve">
+    <value>电量 {0}%</value>
+  </data>
+  <data name="Status_UnknownDevice" xml:space="preserve">
+    <value>未知设备 {0}</value>
+  </data>
+  <data name="Main_LeftTrigger" xml:space="preserve">
+    <value>左扳机</value>
+  </data>
+  <data name="Main_RightTrigger" xml:space="preserve">
+    <value>右扳机</value>
+  </data>
+  <data name="Main_Unsaved" xml:space="preserve">
+    <value>有未保存的修改</value>
+  </data>
+  <data name="Main_CopyPreset" xml:space="preserve">
+    <value>复制预设…</value>
+  </data>
+  <data name="Main_Reset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="Main_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Main_LivePreview" xml:space="preserve">
+    <value>在手柄上实时预览</value>
+  </data>
+  <data name="Main_XInputMode" xml:space="preserve">
+    <value>游戏运行时使用 XInput 模式</value>
+  </data>
+  <data name="Main_XInputModeHint" xml:space="preserve">
+    <value>游戏运行期间，手柄不交给 Steam Input，而是作为普通 XInput 手柄工作（Steam 中没有陀螺仪和背键）。游戏退出几秒后恢复交接。
+
+适用于需要 XInput 模式的工具，例如让游戏自行驱动自适应扳机的 ApexSenseBridge。</value>
+  </data>
+  <data name="Main_Games" xml:space="preserve">
+    <value>游戏</value>
+  </data>
+  <data name="Main_DefaultPresetText" xml:space="preserve">
+    <value>没有列出的游戏运行时生效。两个扳机均为常规模式，无阻力。此预设不可编辑。</value>
+  </data>
+  <data name="Main_RemoveFromList" xml:space="preserve">
+    <value>从列表移除</value>
+  </data>
+  <data name="Main_DefaultSummary" xml:space="preserve">
+    <value>默认 · 无阻力</value>
+  </data>
+  <data name="Main_ConfirmSave" xml:space="preserve">
+    <value>是否保存对“{0}”预设的修改？</value>
+  </data>
+  <data name="Main_DefaultSubtitle" xml:space="preserve">
+    <value>没有列出的游戏运行时生效</value>
+  </data>
+  <data name="Main_ManualSource" xml:space="preserve">
+    <value>手动添加 · {0}</value>
+  </data>
+  <data name="Main_NoOtherGames" xml:space="preserve">
+    <value>暂无其他游戏</value>
+  </data>
+  <data name="Main_ConfirmRemove" xml:space="preserve">
+    <value>是否移除“{0}”及其预设？</value>
+  </data>
+  <data name="Main_RunningApplied" xml:space="preserve">
+    <value>运行中 · 预设已套用</value>
+  </data>
+  <data name="Main_PlugIn" xml:space="preserve">
+    <value>请插入接收器或数据线</value>
+  </data>
+  <data name="Trigger_Travel" xml:space="preserve">
+    <value>行程 0–255</value>
+  </data>
+  <data name="Trigger_NoParams" xml:space="preserve">
+    <value>无参数：扳机可自由活动。</value>
+  </data>
+  <data name="Trigger_VibrationExperimental" xml:space="preserve">
+    <value>实验功能：把游戏震动传入扳机。已在 Steam Input 的测试震动下验证，尚未在实际游戏中验证。</value>
+  </data>
+  <data name="Zone_Normal" xml:space="preserve">
+    <value>无阻力</value>
+  </data>
+  <data name="Zone_Race" xml:space="preserve">
+    <value>从 {0} 位置开始产生阻力</value>
+  </data>
+  <data name="Zone_Recoil" xml:space="preserve">
+    <value>越过 {0} 位置后震动</value>
+  </data>
+  <data name="Zone_Sniper" xml:space="preserve">
+    <value>在 {0}–{1} 处形成阻力墙，随后可突破</value>
+  </data>
+  <data name="Zone_Lock" xml:space="preserve">
+    <value>在 {0} 处硬停止，扳机变为数字按键</value>
+  </data>
+  <data name="Zone_Vibration" xml:space="preserve">
+    <value>同步握把震动</value>
+  </data>
+  <data name="Mode_Normal" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="Mode_Race" xml:space="preserve">
+    <value>赛车</value>
+  </data>
+  <data name="Mode_Recoil" xml:space="preserve">
+    <value>连发</value>
+  </data>
+  <data name="Mode_Sniper" xml:space="preserve">
+    <value>狙击</value>
+  </data>
+  <data name="Mode_Lock" xml:space="preserve">
+    <value>扳机锁</value>
+  </data>
+  <data name="Mode_Vibration" xml:space="preserve">
+    <value>震动</value>
+  </data>
+  <data name="Param_Race_start" xml:space="preserve">
+    <value>阻尼起始位置</value>
+  </data>
+  <data name="Param_Race_strength" xml:space="preserve">
+    <value>阻尼强度</value>
+  </data>
+  <data name="Param_Recoil_start" xml:space="preserve">
+    <value>起始位置</value>
+  </data>
+  <data name="Param_Recoil_press" xml:space="preserve">
+    <value>起始强度</value>
+  </data>
+  <data name="Param_Recoil_strength" xml:space="preserve">
+    <value>震动强度</value>
+  </data>
+  <data name="Param_Recoil_frequency" xml:space="preserve">
+    <value>震动频率</value>
+  </data>
+  <data name="Param_Recoil_match" xml:space="preserve">
+    <value>从震动起始位置开始输出数据</value>
+  </data>
+  <data name="Param_Sniper_start" xml:space="preserve">
+    <value>突破起始位置</value>
+  </data>
+  <data name="Param_Sniper_travel" xml:space="preserve">
+    <value>突破行程</value>
+  </data>
+  <data name="Param_Sniper_resistance" xml:space="preserve">
+    <value>突破阻力</value>
+  </data>
+  <data name="Param_Sniper_match" xml:space="preserve">
+    <value>从突破起始位置开始输出数据</value>
+  </data>
+  <data name="Param_Lock_start" xml:space="preserve">
+    <value>阻尼起始位置</value>
+  </data>
+  <data name="Param_Vibration_scale" xml:space="preserve">
+    <value>强度系数</value>
+  </data>
+  <data name="Param_Vibration_threshold" xml:space="preserve">
+    <value>震动阈值</value>
+  </data>
+  <data name="Param_Vibration_stroke" xml:space="preserve">
+    <value>行程范围</value>
+  </data>
+  <data name="Param_Vibration_frequency" xml:space="preserve">
+    <value>频率</value>
+  </data>
+  <data name="AddGame_Title" xml:space="preserve">
+    <value>添加游戏</value>
+  </data>
+  <data name="AddGame_Search" xml:space="preserve">
+    <value>搜索 Steam 库</value>
+  </data>
+  <data name="AddGame_Placeholder" xml:space="preserve">
+    <value>游戏名称</value>
+  </data>
+  <data name="AddGame_NotInSteam" xml:space="preserve">
+    <value>不是 Steam 游戏？</value>
+  </data>
+  <data name="AddGame_NotInSteamHint" xml:space="preserve">
+    <value>选择它的 exe——程序通过该进程识别游戏。</value>
+  </data>
+  <data name="AddGame_ChooseExe" xml:space="preserve">
+    <value>选择 exe…</value>
+  </data>
+  <data name="AddGame_Reading" xml:space="preserve">
+    <value>正在读取 Steam 库…</value>
+  </data>
+  <data name="AddGame_SteamNotFound" xml:space="preserve">
+    <value>未找到 Steam——请通过 exe 添加游戏。</value>
+  </data>
+  <data name="AddGame_Found_One" xml:space="preserve">
+    <value>在 {1} 个 Steam 库中找到 {0}</value>
+  </data>
+  <data name="AddGame_Found_Many" xml:space="preserve">
+    <value>在 {1} 个 Steam 库中找到 {0}</value>
+  </data>
+  <data name="AddGame_ExeTitle" xml:space="preserve">
+    <value>游戏程序</value>
+  </data>
+  <data name="AddGame_ExeFilter" xml:space="preserve">
+    <value>程序 (*.exe)|*.exe</value>
+  </data>
+  <data name="AddGame_AlreadyListed" xml:space="preserve">
+    <value>该游戏已在列表中。</value>
+  </data>
+  <data name="AddGame_InList" xml:space="preserve">
+    <value>已添加</value>
+  </data>
+  <data name="Settings_SpaceStationText" xml:space="preserve">
+    <value>它可能覆盖交接标志和扳机效果。请关闭空间站并取消其开机启动。</value>
+  </data>
+  <data name="Settings_HowToTurnOff" xml:space="preserve">
+    <value>如何关闭</value>
+  </data>
+  <data name="Settings_HowToSteps" xml:space="preserve">
+    <value>1. 退出空间站：托盘图标 → 退出。
+2. Win+R → 输入 services.msc → 停止“Flydigi Space Station Service”。
+3. 同一窗口把启动类型改为“手动”，使其不随 Windows 启动。
+
+只有更新固件时才需要空间站——届时手动打开即可。</value>
+  </data>
+  <data name="Settings_Controller" xml:space="preserve">
+    <value>手柄</value>
+  </data>
+  <data name="Settings_Model" xml:space="preserve">
+    <value>型号</value>
+  </data>
+  <data name="Settings_Connection" xml:space="preserve">
+    <value>连接方式</value>
+  </data>
+  <data name="Settings_NotConnected" xml:space="preserve">
+    <value>未连接</value>
+  </data>
+  <data name="Settings_Firmware" xml:space="preserve">
+    <value>固件版本</value>
+  </data>
+  <data name="Settings_HandoverOn" xml:space="preserve">
+    <value>已交给 Steam Input</value>
+  </data>
+  <data name="Settings_HandoverOff" xml:space="preserve">
+    <value>未交给 Steam Input</value>
+  </data>
+  <data name="Settings_OwnerNote" xml:space="preserve">
+    <value>占用者：{0}。该标志仅在连接时设置一次，运行期间不会反复切换。</value>
+  </data>
+  <data name="Settings_FirmwareNote" xml:space="preserve">
+    <value>需要 {0} 或更新版本——请在空间站中更新。扳机功能仍可使用。</value>
+  </data>
+  <data name="Settings_PlainXInput" xml:space="preserve">
+    <value>Steam 看到的是普通 XInput 手柄：无陀螺仪、无背键。</value>
+  </data>
+  <data name="Settings_ReturnToNormal" xml:space="preserve">
+    <value>恢复普通模式</value>
+  </data>
+  <data name="Settings_HandToSteam" xml:space="preserve">
+    <value>交给 Steam Input</value>
+  </data>
+  <data name="Settings_HandoverWarning" xml:space="preserve">
+    <value>如果 Steam 正在运行，可能会给手柄分配新的身份并使用不同的 Steam Input 配置。是否继续？</value>
+  </data>
+  <data name="Settings_AutoApply" xml:space="preserve">
+    <value>自动套用</value>
+  </data>
+  <data name="Settings_ApplyOnGameStart" xml:space="preserve">
+    <value>游戏启动时套用预设，退出时恢复常规</value>
+  </data>
+  <data name="Settings_ResendOnReconnect" xml:space="preserve">
+    <value>手柄重连或唤醒后重新发送预设</value>
+  </data>
+  <data name="Settings_PollInterval" xml:space="preserve">
+    <value>游戏检测间隔</value>
+  </data>
+  <data name="Settings_Poll1" xml:space="preserve">
+    <value>1 秒</value>
+  </data>
+  <data name="Settings_Poll2" xml:space="preserve">
+    <value>2 秒</value>
+  </data>
+  <data name="Settings_Poll5" xml:space="preserve">
+    <value>5 秒</value>
+  </data>
+  <data name="Settings_PollLabel" xml:space="preserve">
+    <value>每隔多久检测一次运行中的游戏：</value>
+  </data>
+  <data name="Settings_App" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>关闭窗口时保留在系统托盘</value>
+  </data>
+  <data name="Settings_NotifyOnPresetChange" xml:space="preserve">
+    <value>预设切换时通知</value>
+  </data>
+  <data name="Settings_Export" xml:space="preserve">
+    <value>导出预设</value>
+  </data>
+  <data name="Settings_Import" xml:space="preserve">
+    <value>导入预设</value>
+  </data>
+  <data name="Settings_LogFolder" xml:space="preserve">
+    <value>日志文件夹</value>
+  </data>
+  <data name="Settings_Data" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="Settings_ImportResult" xml:space="preserve">
+    <value>已添加游戏：{0}，已更新预设：{1}。</value>
+  </data>
+  <data name="Tray_StatusHanded" xml:space="preserve">
+    <value>已交给 Steam Input</value>
+  </data>
+  <data name="Tray_StatusConnected" xml:space="preserve">
+    <value>已连接</value>
+  </data>
+  <data name="Tray_StatusNoController" xml:space="preserve">
+    <value>未连接手柄</value>
+  </data>
+  <data name="Tray_StatusBridge" xml:space="preserve">
+    <value>扳机由 ApexSenseBridge 驱动</value>
+  </data>
+  <data name="Tray_StatusXInput" xml:space="preserve">
+    <value>游戏使用 XInput 模式</value>
+  </data>
+  <data name="Tray_OutsideGames" xml:space="preserve">
+    <value>游戏之外</value>
+  </data>
+  <data name="Tray_PlugIn" xml:space="preserve">
+    <value>请插入接收器或数据线</value>
+  </data>
+  <data name="Tray_Now" xml:space="preserve">
+    <value>当前：{0}</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>打开 Apex Triggers</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>暂停自动套用</value>
+  </data>
+  <data name="Tray_ResetTriggers" xml:space="preserve">
+    <value>扳机恢复常规</value>
+  </data>
+  <data name="Tray_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="Notify_PresetApplied" xml:space="preserve">
+    <value>已套用预设：{0}</value>
+  </data>
+  <data name="Notify_HandedTitle" xml:space="preserve">
+    <value>手柄已交给 Steam Input</value>
+  </data>
+  <data name="Notify_HandedText" xml:space="preserve">
+    <value>{0} 已连接（{1}）。Steam 会将其识别为带陀螺仪和背键的 Apex 5。</value>
+  </data>
+  <data name="Notify_FirmwareText" xml:space="preserve">
+    <value>Steam Input 需要 {0} 或更新固件。扳机功能仍可使用。</value>
+  </data>
+  <data name="Notify_SpaceStationText" xml:space="preserve">
+    <value>它可能覆盖扳机设置。打开“设置”查看关闭方法。</value>
+  </data>
+</root>

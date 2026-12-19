@@ -5,19 +5,28 @@ using ApexTriggers.Core.Protocol;
 namespace ApexTriggers.App;
 
 /// <summary>
-/// Language switch over <see cref="Strings"/> (Resources/Strings.resx is English, Strings.ru.resx Russian).
+/// Language switch over <see cref="Strings"/> (Resources/Strings.resx is English, Strings.ru.resx Russian,
+/// Strings.zh.resx Simplified Chinese).
 /// Lookups follow <see cref="Strings.Culture"/>, not the thread culture; a language switch rebuilds the windows.
 /// </summary>
 internal static class L
 {
-    public static bool Ru { get; private set; } = true;
+    public static bool Ru => Code == "ru";
 
-    public static string Code => Ru ? "ru" : "en";
+    /// <summary>Current UI language code: "ru", "zh" or "en".</summary>
+    public static string Code { get; private set; } = "en";
 
-    /// <summary>"ru", "en", or null for the system language.</summary>
+    /// <summary>"ru", "zh", "en", or null for the system language.</summary>
     public static void Set(string? language)
     {
-        Ru = (language ?? CultureInfo.CurrentUICulture.TwoLetterISOLanguageName) == "ru";
+        var code = language;
+        if (string.IsNullOrEmpty(code))
+        {
+            var twoLetter = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+            code = twoLetter == "ru" ? "ru" : twoLetter == "zh" ? "zh" : "en";
+        }
+
+        Code = code is "ru" or "zh" ? code : "en";
         Strings.Culture = CultureInfo.GetCultureInfo(Code);
     }
 
