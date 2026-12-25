@@ -46,7 +46,7 @@ public sealed class GamePreset
 
 public sealed class AppSettings
 {
-    /// <summary>"ru", "en", or null for the system language.</summary>
+    /// <summary>"ru", "zh", "en", or null for the system language.</summary>
     public string? Language { get; set; }
     /// <summary>Hand the pad to Steam Input on connect. Off after "return to normal mode".</summary>
     public bool Handover { get; set; } = true;

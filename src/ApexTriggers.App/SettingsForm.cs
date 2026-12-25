@@ -161,12 +161,14 @@ internal sealed class SettingsForm : Form
 
         var group = new Segmented();
         // Language names stay in their own language whatever the UI language, so they are not resources.
-        var ru = new FlatButton("Русский", ButtonKind.Segment) { Height = 32, Radius = 6, Checked = L.Ru };
-        var en = new FlatButton("English", ButtonKind.Segment) { Height = 32, Radius = 6, Checked = !L.Ru };
-        foreach (var b in new[] { ru, en }) { b.Width = b.PreferredWidth; b.Margin = new Padding(0); }
+        var ru = new FlatButton("Русский", ButtonKind.Segment) { Height = 32, Radius = 6, Checked = L.Code == "ru" };
+        var zh = new FlatButton("简体中文", ButtonKind.Segment) { Height = 32, Radius = 6, Checked = L.Code == "zh" };
+        var en = new FlatButton("English", ButtonKind.Segment) { Height = 32, Radius = 6, Checked = L.Code == "en" };
+        foreach (var b in new[] { ru, zh, en }) { b.Width = b.PreferredWidth; b.Margin = new Padding(0); }
         ru.Click += (_, _) => SetLanguage("ru");
+        zh.Click += (_, _) => SetLanguage("zh");
         en.Click += (_, _) => SetLanguage("en");
-        group.Controls.AddRange([ru, en]);
+        group.Controls.AddRange([ru, zh, en]);
         section.AddRow(Theme.Label(Strings.Settings_Language), group);
 
         section.AddControl(Bound(Strings.Common_StartWithWindows, Autostart.IsEnabled, Autostart.Set));

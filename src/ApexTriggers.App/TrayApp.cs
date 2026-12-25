@@ -158,7 +158,7 @@ internal sealed class TrayApp : ApplicationContext
         _menu.Items.Add(autostart);
         var language = new ToolStripMenuItem(Strings.Tray_Language);
         // Language names stay in their own language whatever the UI language, so they are not resources.
-        foreach (var (code, name) in new[] { ("ru", "Русский"), ("en", "English") })
+        foreach (var (code, name) in new[] { ("ru", "Русский"), ("zh", "简体中文"), ("en", "English") })
         {
             var item = Item(name, () => SetLanguage(code));
             item.Checked = L.Code == code;
